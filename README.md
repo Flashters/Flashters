@@ -6,7 +6,7 @@
 ### 👨‍💻 About Me
 - **Education:** B.S. in Information Technology (Enterprise Data Management) — **Mapúa University** (2023–2026) | GWA: 1.69
 - **Certifications:** TESDA Data Analytics Level III | Oracle Data Platform 2025 Certified Foundations Associate | AWS Partner: Security Essentials
-- **Experience:** Backend Engineer (Globe Project Team) at RCC Colab Solutions Inc. | Data Analytics Intern at ROC.ph | Data & QA Intern at Bridge360, Inc.
+- **Experience:** Database Engineer (Globe Project Team) at RCC Colab Solutions Inc. | Data Analytics Intern at ROC.ph | Data & QA Intern at Bridge360, Inc.
 - **Core Focus:** Turning raw data into clean models, automated pipelines, and actionable business insights using Python, SQL, and Power BI.
 
 ---

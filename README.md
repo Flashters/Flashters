@@ -12,7 +12,7 @@
 
 ### 💼 Experience
 
-#### **Backend Engineer, Globe Project Team** *(Nov. 2026 – Dec. 2026 · 160 Hours)*
+#### **Database Engineer, Globe Project Team** *(Nov. 2026 – Dec. 2026 · 160 Hours)*
 **RCC Colab Solutions Inc.** — Makati City, Philippines *(Onsite)*
 - Created, allocated, and converted stored procedures from Microsoft SQL syntax to PostgreSQL using `pgAdmin 4`.
 - Executed end-to-end step functions for AWS Glue jobs and applied ETL processes within a data pipeline workflow.

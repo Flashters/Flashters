@@ -4,10 +4,32 @@
 ---
 
 ### 👨‍💻 About Me
-- **Education:** B.S. in Information Technology (Enterprise Data Management) — **Mapúa University** (2023–2026) | GWA: 1.69
-- **Certifications:** TESDA Data Analytics Level III | Oracle Data Platform 2025 Certified Foundations Associate | AWS Partner: Security Essentials
-- **Experience:** Database Engineer (Globe Project Team) at RCC Colab Solutions Inc. | Data Analytics Intern at ROC.ph | Data & QA Intern at Bridge360, Inc.
+- **Education:** B.S. in Information Technology (Enterprise Data Management) — **Mapúa University** (Aug. 2023 – Sept. 2026) | Final GWA: **1.69** (Dean's List, 1st Year 1st & 2nd Sem.)
+- **TESDA:** Data Analytics Level III — **TESDA** (Sept. 2026 – Oct. 2026)
 - **Core Focus:** Turning raw data into clean models, automated pipelines, and actionable business insights using Python, SQL, and Power BI.
+
+---
+
+### 💼 Experience
+
+#### **Backend Engineer, Globe Project Team** *(Nov. 2026 – Dec. 2026 · 160 Hours)*
+**RCC Colab Solutions Inc.** — Makati City, Philippines *(Onsite)*
+- Created, allocated, and converted stored procedures from Microsoft SQL syntax to PostgreSQL using `pgAdmin 4`.
+- Executed end-to-end step functions for AWS Glue jobs and applied ETL processes within a data pipeline workflow.
+- Validated expected data in `pgAdmin 4` against actual SQL query results.
+- Earned AWS Partner: Security Essentials certification during the engagement.
+
+#### **Data Analytics Intern, Corporate Services Team** *(Sept. 2026 – Oct. 2026 · 80 Hours)*
+**ROC.ph** — Cavite City, Philippines *(Remote)*
+- Audited webinar topic lists for duplicates using Google Sheets conditional formatting and reference-cell formulas.
+- Scheduled webinars and managed attendee ticketing through WordPress's Eventin feature on a Laravel-built website.
+- Published webinar announcements on ROC's Facebook page via Meta Business Suite.
+
+#### **Data & QA Intern, Product Development Team** *(Jan. 2026 – May 2026 · 488 Hours)*
+**Bridge360, Inc.** — Batangas City, Philippines *(Remote)*
+- Tested ADAL-EMS over 488 hours, verifying application data and workflows and reporting defects to the development team.
+- Compared recorded outputs against expected results to flag data inconsistencies during testing.
+- Authored user manuals and built Help Center documentation on Google Sites.
 
 ---
 
@@ -72,38 +94,38 @@
 - Integrated Web3Forms API to process direct recruiter contact and automated email notifications directly from terminal commands (`sudo hire`).
 - Optimized asset loading and routing state handling to reliably embed interactive project showcases and static PDF resume viewers.
 
-#### 📊 [E-commerce Sales Analysis](https://github.com/Flashters/olist-sales-analysis) *(Python, SQL, SQLite, Power BI)*
+#### 📊 [E-commerce Sales Analysis](https://github.com/Flashters/olist-sales-analysis) *(Python, SQL, SQLite, Power BI)* — *Oct. 2026*
 - Cleaned and joined six tables with Python (`pandas`) into one analysis-ready fact table, adding automated data-quality assertions.
 - Analyzed monthly revenue, average order value, and top product categories using SQL (SQLite) window functions (`RANK`).
 - Built a Power BI dashboard with DAX measures (revenue, orders, late-delivery %, review score) linking late delivery to review scores.
 
-#### 📉 [Customer Churn Prediction](https://github.com/Flashters/customer-churn-prediction) *(Python, scikit-learn, Jupyter Notebook)*
+#### 📉 [Customer Churn Prediction](https://github.com/Flashters/customer-churn-prediction) *(Python, scikit-learn, Jupyter Notebook)* — *Oct. 2026*
 - Built a leakage-safe `scikit-learn` Pipeline (imputation, scaling, one-hot encoding) on 7,000+ telecom customer records.
 - Evaluated and compared Logistic Regression and Random Forest models using stratified 5-fold cross-validation (ROC-AUC) and tested on a held-out set.
 
-#### ⛅ [Automated Weather ETL Pipeline](https://github.com/Flashters/ph-weather-pipeline) *(Python, SQLite, GitHub Actions, Streamlit)*
+#### ⛅ [Automated Weather ETL Pipeline](https://github.com/Flashters/ph-weather-pipeline) *(Python, SQLite, GitHub Actions, Streamlit)* — *Nov. 2026*
 - Built a Python data pipeline that pulls hourly weather data from a web API for five Philippine cities and saves it to a SQLite database without creating duplicate records.
 - Scheduled the pipeline to run automatically every six hours using GitHub Actions.
 - Created an interactive Streamlit dashboard to explore and visualize the collected weather data.
 
-#### 📱 [Handee Mobile & Admin Application](https://github.com/amarpajarito/handee-mobile.git) *(PostgreSQL, Supabase, Expo React Native, Next.js)* — *Thesis Project*
+#### 📱 [Handee Mobile & Admin Application](https://github.com/amarpajarito/handee-mobile.git) *(PostgreSQL, Supabase, Expo React Native, Next.js)* — *Thesis Project · Jan. 2026 – July 2026*
 - Designed the relational PostgreSQL database on Supabase for a skilled-trade marketplace covering providers, jobs, quotes, payments, ratings, and tracking using SQL schemas and migration files.
 - Defined table relationships and enums in SQL to keep provider verification, job posting, and payment data organized.
-- Validated cross-platform data consistency between the Expo React Native mobile app and the Next.js admin dashboard on a unified Supabase backend.
+- Checked data consistency between the Expo React Native mobile app and the Next.js admin dashboard on a unified Supabase backend.
 
 ---
 
 ### 🌟 Contributed Projects & Collaborative Work
 
-#### 🌤️ [WeatherWise](https://github.com/aynaynayn/WeatherWise) *(Flask, React, JavaScript, Tailwind CSS)*
+#### 🌤️ [WeatherWise](https://github.com/aynaynayn/WeatherWise) *(Flask, React, JavaScript, Tailwind CSS)* — *Aug. 2025 – Nov. 2025*
 - Developed interactive frontend weather dashboard views and stock adjustment control panels.
-- Conducted QA testing across the Flask and JavaScript application, verifying weather API responses against expected outputs and logging defects.
+- Tested the Flask and JavaScript application, verifying weather API responses against expected results and logging defects.
 
 #### 🗄️ [EDM Oracle Project - EDM 2](https://github.com/BiancaEllaOcampo/EDMOracleProject) *(Oracle SQL, Oracle APEX, ER Diagramming)*
 - Built relational database schema constraints and validated primary/foreign key mappings.
 - Implemented data integrity checks to ensure relational consistency across database tables.
 
-#### ⚙️ [Employee Management System / CRUD App](https://github.com/apjakilan/CRUDAPP_GRP2) *(Java, Spring Boot, MySQL, Git)*
+#### ⚙️ [Employee Management System / CRUD App](https://github.com/apjakilan/CRUDAPP_GRP2) *(Java, Spring Boot, MySQL, Git)* — *Sept. 2025 – Oct. 2025*
 - Designed MySQL database schemas for employee records, job applications, attendance, and compensation data.
 - Wrote SQL queries for data retrieval and validated backend data consistency across Spring Boot controllers, services, and repositories while enforcing Git branch protection workflows.
 
@@ -111,11 +133,11 @@
 
 ### 🏆 Certifications & Activities
 - **AWS Partner: Security Essentials** — AWS *(Nov. 2026)*
-- **TESDA: Data Analytics Level III** — TESDA *(Nov. 2026)*
+- **TESDA: Data Analytics** — TESDA *(Nov. 2026)*
 - **Oracle Data Platform 2025 Certified Foundations Associate** — Oracle *(Oct. 2025 – Oct. 2027)*
 - **Advanced Oracle Monitoring and Tuning Techniques** — Coursera / Packt *(Oct. 2025)*
 - **Comprehensive Tuning and Optimization for Oracle Databases** — Coursera / Packt *(Aug. 2025)*
-- **Make My Eyes: World Youth AI Object Recognition Programming Participant** — University of Santo Tomas *(2025–2027)*
+- **Make My Eyes: World Youth AI Object Recognition Programming Participant** — University of Santo Tomas *(Oct. 2025 – Oct. 2027)*
 
 ---
 
@@ -131,3 +153,4 @@
   <img src="https://github-stats-extended.vercel.app/api?username=Flashters&show_icons=true&theme=synthwave" alt="Flashters's GitHub Stats" width="49.5%" />
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Flashters&layout=compact&theme=synthwave" alt="Most Used Languages" width="49.5%" />
 </p>
+```[cite: 2]
